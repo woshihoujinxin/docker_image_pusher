@@ -1,7 +1,6 @@
-ghcr.io/zulip/zulip-server:13.5-0
-ghcr.io/zulip/zulip-postgresql:18
+mattermost/mattermost-team-edition:latest
+postgres:16-alpine
 rabbitmq:4.2
 redis:alpine
 memcached:alpine
-mattermost/mattermost-team-edition:latest
-postgres:16-alpine
+ghcr.io/zulip/zulip-postgresql:18
