@@ -1,7 +1,1 @@
-ghcr.io/zulip/zulip-server:13.5-0
-ghcr.io/zulip/zulip-postgresql:18
-rabbitmq:4.2
-redis:alpine
-memcached:alpine
-mattermost/mattermost-team-edition:latest
-postgres:16-alpine
+nousresearch/hermes-agent:v2026.8.13
